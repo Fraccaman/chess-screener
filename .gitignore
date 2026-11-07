@@ -1,0 +1,7 @@
+training/.venv/
+training/assets/
+training/out/
+training/real/
+training/hard/
+__pycache__/
+.DS_Store
